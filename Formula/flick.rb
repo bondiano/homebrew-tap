@@ -1,28 +1,28 @@
 class Flick < Formula
   desc "Compiler and toolchain for the Flick language"
   homepage "https://bondiano.github.io/flick-lang/"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.1.0/flick-aarch64-apple-darwin.tar.gz"
-      sha256 "5933a712c445583373d995b18dfb46fd3229cf9b294efd641b10abf0b713b5e6"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-aarch64-apple-darwin.tar.gz"
+      sha256 "0c95aba099b9e63cb9148a21747abe464f415cfdea04708bf8a33699dd19879c"
     end
     on_intel do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.1.0/flick-x86_64-apple-darwin.tar.gz"
-      sha256 "7380bfdaf82950beff1cf9054c39f02a565e6c6399c7b320fdbb932e50878c85"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-x86_64-apple-darwin.tar.gz"
+      sha256 "d255bc8e78a5496a5e3d208dcf97a878c73944115688c9b96268bdab5e2b1464"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.1.0/flick-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0ec80ab1d7e15d19e75b08809dbfb86061f10f83d720da4109568f48258124f7"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "88180753cb0c3d9a8b7f217d69f40a711494ff1d7f8d9b6c587c077117bac340"
     end
     on_intel do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.1.0/flick-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2fd7becf9e45e818b557ac9e252d5ff93428201d575582bfa807280780afd060"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "eff78dba807070292b8a28d6722369e8a50f428c46734d70a803810a8ae91126"
     end
   end
 
