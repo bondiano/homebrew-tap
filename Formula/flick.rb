@@ -1,33 +1,33 @@
 class Flick < Formula
   desc "Compiler and toolchain for the Flick language"
-  homepage "https://bondiano.github.io/flick-lang/"
-  version "0.2.0"
+  homepage "https://flick-lang.dev/"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-aarch64-apple-darwin.tar.gz"
-      sha256 "0c95aba099b9e63cb9148a21747abe464f415cfdea04708bf8a33699dd19879c"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.3.0/flick-aarch64-apple-darwin.tar.gz"
+      sha256 "5c1c10f002b77f28f29d7f358a6682544b25a4e641ac3fcc2ffb9cb99db49089"
     end
     on_intel do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-x86_64-apple-darwin.tar.gz"
-      sha256 "d255bc8e78a5496a5e3d208dcf97a878c73944115688c9b96268bdab5e2b1464"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.3.0/flick-x86_64-apple-darwin.tar.gz"
+      sha256 "a40754984da641e0b6d9e9772892acde9bdcf43e2f10b0194bfe390077e1fb81"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "88180753cb0c3d9a8b7f217d69f40a711494ff1d7f8d9b6c587c077117bac340"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.3.0/flick-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "be860c0a7eb95377144fc314396c98b711c0366fcb48d55e0a7093da1a4db870"
     end
     on_intel do
-      url "https://github.com/bondiano/flick-lang/releases/download/v0.2.0/flick-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "eff78dba807070292b8a28d6722369e8a50f428c46734d70a803810a8ae91126"
+      url "https://github.com/bondiano/flick-lang/releases/download/v0.3.0/flick-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "792ea1b3e95563455786c201201a3131fe146dfc44c90918880b1910bf27cbad"
     end
   end
 
   def install
-    bin.install "flick"
+    bin.install "flick", "flick-vm"
   end
 
   def caveats
@@ -36,5 +36,6 @@ class Flick < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/flick --version")
+    assert_match version.to_s, shell_output("#{bin}/flick-vm --version")
   end
 end
